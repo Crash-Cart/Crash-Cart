@@ -1,4 +1,4 @@
-# Joseph Siena
+# Joey Siena
 
 **Paramedic transitioning to Cybersecurity (GRC | SOC)** · AAS in Cybersecurity (in progress, GPA 3.6) · NYC Metro
 
